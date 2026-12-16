@@ -1,6 +1,6 @@
 # Portfólio GRC — Plural Consulting
 
-Repositório de documentação de Segurança da Informação desenvolvido sobre a empresa fictícia **Plural Consulting**, construído a partir de um cenário realista baseado em problemas comuns enfrentados por pequenas e médias empresas brasileiras.
+Repositório de documentação de Segurança da Informação desenvolvido como projeto aplicado de Programa de Segurança da Informação (SGSI) para empresa confidencial do setor de consultoria empresarial, construído a partir de um cenário realista baseado em problemas comuns enfrentados por pequenas e médias empresas brasileiras.
 
 ---
 
